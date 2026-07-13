@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xici4399"
+version = "2.1.1"
+description = "4399 平台存档 API 与 AMF3 编解码整合库"
+readme = "xici4399/README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "XiciStudio" },
+]
+keywords = [
+    "4399",
+    "amf3",
+    "save",
+    "game",
+    "flash",
+    "burst-gun-assault",
+    "reverse-engineering",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Archiving",
+]
+
+dependencies = [
+    "requests>=2.28",
+    "miniamf>=0.9",
+]
+
+[project.optional-dependencies]
+test = []
+
+[project.scripts]
+xici4399 = "xici4399.__main__:cli_entry"
+
+[project.urls]
+Homepage = "https://github.com/XiciStudio/4399-game-api-toolkit"
+Issues = "https://github.com/XiciStudio/4399-game-api-toolkit/issues"
+
+[tool.setuptools]
+packages = ["xici4399"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+xici4399 = ["DIAGNOSIS.md"]
